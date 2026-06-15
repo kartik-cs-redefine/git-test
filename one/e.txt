@@ -1,1 +1,2 @@
 this file is created in new branch named as bug-fix
+bug fixed
