@@ -2,3 +2,5 @@ this file is created in new branch named as bug-fix
 bug fixed
 all bug solved 
 done
+
+another fix message for pulplemode
